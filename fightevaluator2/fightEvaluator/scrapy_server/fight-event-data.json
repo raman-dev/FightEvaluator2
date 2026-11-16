@@ -1,79 +1,64 @@
 {
     "event": {
-        "title": "UFC 334: Gane vs. Hokit",
-        "link": "https://www.tapology.com/fightcenter/events/147320-ufc-334",
-        "date": "2026-11-14"
+        "title": "UFC Fight Night: Proch\u00e1zka vs. Stirling",
+        "link": "https://www.tapology.com/fightcenter/events/148467-ufc-fight-night",
+        "date": "2026-11-21"
     },
     "matchups": [
         {
             "fighters_raw": [
                 {
-                    "name": "ciryl gane",
-                    "link": "https://www.tapology.com/fightcenter/fighters/187819-cyril-gane-real-c"
+                    "name": "jiri prochazka",
+                    "link": "https://www.tapology.com/fightcenter/fighters/34779-jiri-prochazka"
                 },
                 {
-                    "name": "josh hokit",
-                    "link": "https://www.tapology.com/fightcenter/fighters/403293-josh-hokit"
+                    "name": "navajo stirling",
+                    "link": "https://www.tapology.com/fightcenter/fighters/259609-navajo-sterling"
                 }
             ],
-            "weight_class": 265,
+            "weight_class": 205,
             "rounds": 5,
             "isprelim": false
         },
         {
             "fighters_raw": [
                 {
-                    "name": "kayla harrison",
-                    "link": "https://www.tapology.com/fightcenter/fighters/34265-kayla-harrison"
+                    "name": "aljamain sterling",
+                    "link": "https://www.tapology.com/fightcenter/fighters/aljamain-sterling"
                 },
                 {
-                    "name": "amanda nunes",
-                    "link": "https://www.tapology.com/fightcenter/fighters/amanda-nunes-lioness-of-the-ring"
+                    "name": "kevin vallejos",
+                    "link": "https://www.tapology.com/fightcenter/fighters/227542-kevin-vallejos"
                 }
             ],
-            "weight_class": 135,
-            "rounds": 5,
-            "isprelim": false
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "caio borralho",
-                    "link": "https://www.tapology.com/fightcenter/fighters/107316-caio-borralho-cara-de-kombi"
-                },
-                {
-                    "name": "yousri belgaroui",
-                    "link": "https://www.tapology.com/fightcenter/fighters/237485-yousri-belgaroui-baby-face-assassin"
-                }
-            ],
-            "weight_class": 185,
+            "weight_class": 145,
             "rounds": 3,
             "isprelim": false
         },
         {
             "fighters_raw": [
                 {
-                    "name": "uros medic",
-                    "link": "https://www.tapology.com/fightcenter/fighters/175629-uros-medic"
+                    "name": "dan hooker",
+                    "link": "https://www.tapology.com/fightcenter/fighters/18854-daniel-hooker"
                 },
                 {
-                    "name": "kevin holland",
-                    "link": "https://www.tapology.com/fightcenter/fighters/35757-kevin-holland"
+                    "name": "brian ortega",
+                    "link": "https://www.tapology.com/fightcenter/fighters/40994-brian-ortega"
                 }
             ],
-            "weight_class": 170,
+            "weight_class": 155,
             "rounds": 3,
             "isprelim": false
         },
         {
             "fighters_raw": [
                 {
-                    "name": "luis gurule",
-                    "link": "https://www.tapology.com/fightcenter/fighters/301015-luis-gurule"
+                    "name": "kyoji horiguchi",
+                    "link": "https://www.tapology.com/fightcenter/fighters/19983-kyoji-horiguchi"
                 },
                 {
-                    "name": "bilal hasan",
-                    "link": "https://www.tapology.com/fightcenter/fighters/326683-bilal-hasan"
+                    "name": "asu almabayev",
+                    "link": "https://www.tapology.com/fightcenter/fighters/127726-khamzat-sakalov"
                 }
             ],
             "weight_class": 125,
@@ -83,12 +68,72 @@
         {
             "fighters_raw": [
                 {
-                    "name": "stephen thompson",
-                    "link": "https://www.tapology.com/fightcenter/fighters/16753-stephen-thompson-wonderboy"
+                    "name": "ikram aliskerov",
+                    "link": "https://www.tapology.com/fightcenter/fighters/108253-ikram-aliskerov"
                 },
                 {
-                    "name": "charles radtke",
-                    "link": "https://www.tapology.com/fightcenter/fighters/29374-charlie-radtke"
+                    "name": "jared cannonier",
+                    "link": "https://www.tapology.com/fightcenter/fighters/63163-jared-cannonier"
+                }
+            ],
+            "weight_class": 185,
+            "rounds": 3,
+            "isprelim": false
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "santiago luna",
+                    "link": "https://www.tapology.com/fightcenter/fighters/346450-santiago-luna"
+                },
+                {
+                    "name": "aleksandre topuria",
+                    "link": "https://www.tapology.com/fightcenter/fighters/100890-alex-topuria"
+                }
+            ],
+            "weight_class": 135,
+            "rounds": 3,
+            "isprelim": true
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "shamil gaziev",
+                    "link": "https://www.tapology.com/fightcenter/fighters/201352-shamil-gaziev"
+                },
+                {
+                    "name": "tallison teixeira",
+                    "link": "https://www.tapology.com/fightcenter/fighters/313650-xicao-teixeira"
+                }
+            ],
+            "weight_class": 265,
+            "rounds": 3,
+            "isprelim": true
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "amir albazi",
+                    "link": "https://www.tapology.com/fightcenter/fighters/84737-amir-albazi"
+                },
+                {
+                    "name": "alessandro costa",
+                    "link": "https://www.tapology.com/fightcenter/fighters/125815-alessandro-costa"
+                }
+            ],
+            "weight_class": 125,
+            "rounds": 3,
+            "isprelim": true
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "jake matthews",
+                    "link": "https://www.tapology.com/fightcenter/fighters/45260-jake-matthews"
+                },
+                {
+                    "name": "tahir abdullayev",
+                    "link": "https://www.tapology.com/fightcenter/fighters/163438-tahir-abdullaev-tank"
                 }
             ],
             "weight_class": 170,
@@ -98,12 +143,12 @@
         {
             "fighters_raw": [
                 {
-                    "name": "drew dober",
-                    "link": "https://www.tapology.com/fightcenter/fighters/drew-dober"
+                    "name": "nikolas motta",
+                    "link": "https://www.tapology.com/fightcenter/fighters/36808-nikolas-palhares"
                 },
                 {
-                    "name": "chris duncan",
-                    "link": "https://www.tapology.com/fightcenter/fighters/68484-chris-duncan"
+                    "name": "dom mar fan",
+                    "link": "https://www.tapology.com/fightcenter/fighters/196890-dom-mar-fan"
                 }
             ],
             "weight_class": 155,
@@ -113,90 +158,15 @@
         {
             "fighters_raw": [
                 {
-                    "name": "jim miller",
-                    "link": "https://www.tapology.com/fightcenter/fighters/jim-miller"
+                    "name": "diyar nurgozhay",
+                    "link": "https://www.tapology.com/fightcenter/fighters/181154-diyar-nurkozhay"
                 },
                 {
-                    "name": "terrance mckinney",
-                    "link": "https://www.tapology.com/fightcenter/fighters/126382-terrance-mckinney"
+                    "name": "alik lorenz",
+                    "link": "https://www.tapology.com/fightcenter/fighters/237265-alik-lorenz"
                 }
             ],
-            "weight_class": 155,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "donte johnson",
-                    "link": "https://www.tapology.com/fightcenter/fighters/342862-donte-johnson"
-                },
-                {
-                    "name": "cesar almeida",
-                    "link": "https://www.tapology.com/fightcenter/fighters/126015-csar-almeida"
-                }
-            ],
-            "weight_class": 185,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "melquizael costa",
-                    "link": "https://www.tapology.com/fightcenter/fighters/101043-melquizael-costa-melkcalty"
-                },
-                {
-                    "name": "jared gordon",
-                    "link": "https://www.tapology.com/fightcenter/fighters/17754-jared-gordon"
-                }
-            ],
-            "weight_class": 155,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "macy chiasson",
-                    "link": "https://www.tapology.com/fightcenter/fighters/77737-macy-chiasson"
-                },
-                {
-                    "name": "bia mesquita",
-                    "link": "https://www.tapology.com/fightcenter/fighters/210835-beatriz-mesquita"
-                }
-            ],
-            "weight_class": 135,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "alatengheili",
-                    "link": "https://www.tapology.com/fightcenter/fighters/57170-ala-tengheili"
-                },
-                {
-                    "name": "juan diaz",
-                    "link": "https://www.tapology.com/fightcenter/fighters/170071-juan-diaz"
-                }
-            ],
-            "weight_class": 135,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "evan elder",
-                    "link": "https://www.tapology.com/fightcenter/fighters/108144-evan-elders"
-                },
-                {
-                    "name": "samuel sanches",
-                    "link": "https://www.tapology.com/fightcenter/fighters/305793-samuel-sanches"
-                }
-            ],
-            "weight_class": 155,
+            "weight_class": 205,
             "rounds": 3,
             "isprelim": true
         }
