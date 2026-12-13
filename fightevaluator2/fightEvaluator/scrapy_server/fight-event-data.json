@@ -1,184 +1,154 @@
 {
     "event": {
-        "title": "UFC 335: Oliveira vs. Lopes",
-        "link": "https://www.tapology.com/fightcenter/events/147321-ufc-335",
-        "date": "2026-12-12"
+        "title": "UFC Fight Night: Rodriguez vs. Garcia",
+        "link": "https://www.tapology.com/fightcenter/events/149712-ufc-fight-night",
+        "date": "2027-01-16"
     },
     "matchups": [
         {
             "fighters_raw": [
                 {
-                    "name": "charles oliveira",
-                    "link": "https://www.tapology.com/fightcenter/fighters/charles-oliveira-do-bronx"
+                    "name": "yair rodriguez",
+                    "link": "https://www.tapology.com/fightcenter/fighters/70995-yair-rodriguez"
                 },
                 {
-                    "name": "diego lopes",
-                    "link": "https://www.tapology.com/fightcenter/fighters/85643-diego-lopes"
-                }
-            ],
-            "weight_class": 155,
-            "rounds": 5,
-            "isprelim": false
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "sergei pavlovich",
-                    "link": "https://www.tapology.com/fightcenter/fighters/89112-sergey-pavlovich"
-                },
-                {
-                    "name": "alex pereira",
-                    "link": "https://www.tapology.com/fightcenter/fighters/117305-alex-pereira"
-                }
-            ],
-            "weight_class": 265,
-            "rounds": 5,
-            "isprelim": false
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "brandon moreno",
-                    "link": "https://www.tapology.com/fightcenter/fighters/27833-brandon-moreno-the-assassin"
-                },
-                {
-                    "name": "charles johnson",
-                    "link": "https://www.tapology.com/fightcenter/fighters/117993-charles-johnson"
-                }
-            ],
-            "weight_class": 125,
-            "rounds": 3,
-            "isprelim": false
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "king green",
-                    "link": "https://www.tapology.com/fightcenter/fighters/bobby-green-king"
-                },
-                {
-                    "name": "jared gordon",
-                    "link": "https://www.tapology.com/fightcenter/fighters/17754-jared-gordon"
-                }
-            ],
-            "weight_class": 165,
-            "rounds": 3,
-            "isprelim": false
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "damian pinas",
-                    "link": "https://www.tapology.com/fightcenter/fighters/389237-damian-pinas"
-                },
-                {
-                    "name": "chris ewert",
-                    "link": "https://www.tapology.com/fightcenter/fighters/374868-christopher-ewert-el-tanke"
-                }
-            ],
-            "weight_class": 205,
-            "rounds": 3,
-            "isprelim": false
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "kyler phillips",
-                    "link": "https://www.tapology.com/fightcenter/fighters/93501-kyler-phillips"
-                },
-                {
-                    "name": "ethyn ewing",
-                    "link": "https://www.tapology.com/fightcenter/fighters/200313-ethyn-ewing"
-                }
-            ],
-            "weight_class": 135,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "chris padilla",
-                    "link": "https://www.tapology.com/fightcenter/fighters/56978-chris-padilla"
-                },
-                {
-                    "name": "chase hooper",
-                    "link": "https://www.tapology.com/fightcenter/fighters/158947-chase-hooper"
-                }
-            ],
-            "weight_class": 155,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "chris gutierrez",
-                    "link": "https://www.tapology.com/fightcenter/fighters/34369-chris-gutierrez"
-                },
-                {
-                    "name": "cody haddon",
-                    "link": "https://www.tapology.com/fightcenter/fighters/187868-cody-haddon"
-                }
-            ],
-            "weight_class": 135,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "junior tafa",
-                    "link": "https://www.tapology.com/fightcenter/fighters/242095-junior-tafa"
-                },
-                {
-                    "name": "quentin pasley",
-                    "link": "https://www.tapology.com/fightcenter/fighters/322970-quentin-parsley"
-                }
-            ],
-            "weight_class": 205,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "jacqueline cavalcanti",
-                    "link": "https://www.tapology.com/fightcenter/fighters/196666-jaqueline-cavalcanti"
-                },
-                {
-                    "name": "michelle montague",
-                    "link": "https://www.tapology.com/fightcenter/fighters/237486-michell-montague"
-                }
-            ],
-            "weight_class": 135,
-            "rounds": 3,
-            "isprelim": true
-        },
-        {
-            "fighters_raw": [
-                {
-                    "name": "john yannis",
-                    "link": "https://www.tapology.com/fightcenter/fighters/151617-john-yannies"
-                },
-                {
-                    "name": "malcolm wellmaker",
-                    "link": "https://www.tapology.com/fightcenter/fighters/180221-malcolm-wellmaker"
+                    "name": "steve garcia",
+                    "link": "https://www.tapology.com/fightcenter/fighters/41407-steve-garcia-jr"
                 }
             ],
             "weight_class": 145,
+            "rounds": 5,
+            "isprelim": false
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "daniel rodriguez",
+                    "link": "https://www.tapology.com/fightcenter/fighters/61421-daniel-rodriguez"
+                },
+                {
+                    "name": "roberto soldic",
+                    "link": "https://www.tapology.com/fightcenter/fighters/90283-roberto-soldic"
+                }
+            ],
+            "weight_class": 170,
+            "rounds": 3,
+            "isprelim": false
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "chidi njokuani",
+                    "link": "https://www.tapology.com/fightcenter/fighters/chidi-njokuani"
+                },
+                {
+                    "name": "ignacio bahamondes",
+                    "link": "https://www.tapology.com/fightcenter/fighters/105800-ignacio-carabantes"
+                }
+            ],
+            "weight_class": 170,
+            "rounds": 3,
+            "isprelim": false
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "geoff neal",
+                    "link": "https://www.tapology.com/fightcenter/fighters/20058-geoffrey-neal"
+                },
+                {
+                    "name": "chris curtis",
+                    "link": "https://www.tapology.com/fightcenter/fighters/14863-christopher-curtis-the-action-man"
+                }
+            ],
+            "weight_class": 170,
+            "rounds": 3,
+            "isprelim": false
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "marquel mederos",
+                    "link": "https://www.tapology.com/fightcenter/fighters/168712-marquel-mederos"
+                },
+                {
+                    "name": "diego ferreira",
+                    "link": "https://www.tapology.com/fightcenter/fighters/carlos-ferreira"
+                }
+            ],
+            "weight_class": 155,
+            "rounds": 3,
+            "isprelim": false
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "magomed zaynukov",
+                    "link": "https://www.tapology.com/fightcenter/fighters/286665-magomed-zaynukov"
+                },
+                {
+                    "name": "piero guaylupo",
+                    "link": "https://www.tapology.com/fightcenter/fighters/384019-piero-guaylupo"
+                }
+            ],
+            "weight_class": 155,
+            "rounds": 3,
+            "isprelim": false
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "toshiomi kazama",
+                    "link": "https://www.tapology.com/fightcenter/fighters/265124-toshiomi-kazama"
+                },
+                {
+                    "name": "john garza",
+                    "link": "https://www.tapology.com/fightcenter/fighters/295765-john-garza"
+                }
+            ],
+            "weight_class": 135,
             "rounds": 3,
             "isprelim": true
         },
         {
             "fighters_raw": [
                 {
-                    "name": "angela hill",
-                    "link": "https://www.tapology.com/fightcenter/fighters/57525-angela-hill-overkill"
+                    "name": "steven asplund",
+                    "link": "https://www.tapology.com/fightcenter/fighters/338034-steven-asplund"
                 },
                 {
-                    "name": "shanelle dyer",
-                    "link": "https://www.tapology.com/fightcenter/fighters/221195-shanelle-dyer"
+                    "name": "gokhan saricam",
+                    "link": "https://www.tapology.com/fightcenter/fighters/203358-gokhan-saricam"
+                }
+            ],
+            "weight_class": 265,
+            "rounds": 3,
+            "isprelim": true
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "robert valentin",
+                    "link": "https://www.tapology.com/fightcenter/fighters/136498-robert-valentin"
+                },
+                {
+                    "name": "gilbert urbina",
+                    "link": "https://www.tapology.com/fightcenter/fighters/68420-gilbert-urbina"
+                }
+            ],
+            "weight_class": 185,
+            "rounds": 3,
+            "isprelim": true
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "sam hughes",
+                    "link": "https://www.tapology.com/fightcenter/fighters/140901-sam-hughes"
+                },
+                {
+                    "name": "karolina kowalkiewicz",
+                    "link": "https://www.tapology.com/fightcenter/fighters/35968-karolina-kowalkiewicz"
                 }
             ],
             "weight_class": 115,
@@ -188,12 +158,42 @@
         {
             "fighters_raw": [
                 {
-                    "name": "nilson rojas",
-                    "link": "https://www.tapology.com/fightcenter/fighters/135500-nilson-rojas"
+                    "name": "ryan spann",
+                    "link": "https://www.tapology.com/fightcenter/fighters/20908-ryan-spann"
                 },
                 {
-                    "name": "roque conceicao",
-                    "link": "https://www.tapology.com/fightcenter/fighters/145239-roque-junior"
+                    "name": "louie sutherland",
+                    "link": "https://www.tapology.com/fightcenter/fighters/245967-louie-sutherland"
+                }
+            ],
+            "weight_class": 265,
+            "rounds": 3,
+            "isprelim": true
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "kennedy nzechukwu",
+                    "link": "https://www.tapology.com/fightcenter/fighters/119288-kennedy-nzechukwu"
+                },
+                {
+                    "name": "elisha ellison",
+                    "link": "https://www.tapology.com/fightcenter/fighters/364104-elisha-ellison"
+                }
+            ],
+            "weight_class": 265,
+            "rounds": 3,
+            "isprelim": true
+        },
+        {
+            "fighters_raw": [
+                {
+                    "name": "alden coria",
+                    "link": "https://www.tapology.com/fightcenter/fighters/111613-alden-coria"
+                },
+                {
+                    "name": "michael aljarouj",
+                    "link": "https://www.tapology.com/fightcenter/fighters/154253-michael-aljarouj"
                 }
             ],
             "weight_class": 125,
